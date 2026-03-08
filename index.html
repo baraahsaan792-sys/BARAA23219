@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="0; url=pages/index.html">
+<title>Loving Homes</title>
+<script>
+  (function(){
+    var target = 'pages/index.html';
+    if (location.pathname && !location.pathname.endsWith('/')) {
+      target = location.pathname.replace(/[^\/]*$/, '') + 'pages/index.html';
+    }
+    try { location.replace('pages/index.html'); } catch(e) { location.href = 'pages/index.html'; }
+  })();
+</script>
+</head>
+<body>
+<a href="pages/index.html">الانتقال للرئيسية</a>
+</body>
+</html>
